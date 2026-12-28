@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lexi · Английский по карточкам</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header><b>Lexi</b><span>Английский по карточкам</span></header>
+    <main>
+      <h1>Английский по карточкам</h1>
+      <p class="desc">
+        Повторяй слова, отмечай выученные и добавляй новые пары. Сложные слова
+        возвращаются в конец очереди.
+      </p>
+      <div class="row">
+        <b id="count"></b
+        ><button id="again" class="secondary">Повторить всё</button>
+      </div>
+      <progress></progress><button id="card" class="box"></button>
+      <div class="line">
+        <button id="later" class="secondary">Ещё раз</button
+        ><button id="ok">Знаю</button>
+      </div>
+      <h2>Мой словарь</h2>
+      <form>
+        <input
+          name="term"
+          placeholder="Слово"
+          aria-label="Слово"
+          required
+          maxlength="40"
+        /><input
+          name="answer"
+          aria-label="Перевод"
+          placeholder="Перевод"
+          required
+          maxlength="60"
+        /><button>Добавить</button>
+      </form>
+      <div id="deck"></div>
+    </main>
+    <footer>
+      Нуржигит Нурдинов<a href="https://github.com/tuheguhuh369-art">GitHub</a>
+    </footer>
+    <script src="./app.js"></script>
+  </body>
+</html>

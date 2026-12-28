@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hue · Генератор палитр</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header><b>Hue</b><span>Генератор палитр</span></header>
+    <main>
+      <h1>Генератор палитр</h1>
+      <p class="desc">
+        Получи пять оттенков одного цвета. Зафиксируй удачные варианты и скачай
+        CSS-переменные.
+      </p>
+      <div class="line">
+        <input aria-label="Базовый цвет" type="color" value="#315ccc" /><button
+          id="random"
+        >
+          Случайный цвет</button
+        ><button id="css" class="secondary">Скачать CSS</button>
+      </div>
+      <section></section>
+      <pre></pre>
+      <div id="msg" role="status"></div>
+    </main>
+    <footer>
+      Нуржигит Нурдинов<a href="https://github.com/tuheguhuh369-art">GitHub</a>
+    </footer>
+    <script src="./app.js"></script>
+  </body>
+</html>

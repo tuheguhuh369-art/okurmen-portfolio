@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Flow · Доска задач</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header><b>Flow</b><span>Доска задач</span></header>
+    <main>
+      <h1>Доска задач</h1>
+      <p class="desc">
+        Разбей проект на задачи. Перемещай карточки мышью или меняй этап в меню
+        карточки.
+      </p>
+      <form>
+        <label
+          >Задача<input
+            name="task"
+            required
+            maxlength="90"
+            placeholder="Написать тесты" /></label
+        ><label
+          >Приоритет<select name="priority">
+            <option>Обычный</option>
+            <option>Высокий</option>
+          </select></label
+        ><button>Добавить</button>
+      </form>
+      <div class="line">
+        <input
+          id="filter"
+          type="search"
+          placeholder="Найти задачу"
+          aria-label="Найти задачу"
+        /><small id="stat"></small>
+      </div>
+      <progress max="1"></progress>
+      <div class="columns"></div>
+    </main>
+    <footer>
+      Нуржигит Нурдинов<a href="https://github.com/tuheguhuh369-art">GitHub</a>
+    </footer>
+    <script src="./app.js"></script>
+  </body>
+</html>

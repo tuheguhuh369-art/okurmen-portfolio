@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tactic · Футбольная тактика</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header><b>Tactic</b><span>Футбольная тактика</span></header>
+    <main>
+      <h1>Футбольная тактика</h1>
+      <p class="desc">
+        Выбери схему, перетащи игроков и подпиши состав. Нажми на номер, чтобы
+        изменить имя.
+      </p>
+      <div class="line">
+        <select aria-label="Схема">
+          <option>4-3-3</option>
+          <option>4-4-2</option>
+          <option>3-5-2</option></select
+        ><button id="reset">Расставить по схеме</button>
+      </div>
+      <div id="pitch" aria-label="Поле"></div>
+      <form>
+        <label>Номер<select id="num"></select></label
+        ><label>Игрок<input name="player" required maxlength="14" /></label
+        ><button>Сохранить имя</button>
+      </form>
+    </main>
+    <footer>
+      Нуржигит Нурдинов<a href="https://github.com/tuheguhuh369-art">GitHub</a>
+    </footer>
+    <script src="./app.js"></script>
+  </body>
+</html>

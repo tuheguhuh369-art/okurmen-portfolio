@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Som · Бюджет в сомах</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header><b>Som</b><span>Бюджет в сомах</span></header>
+    <main>
+      <h1>Бюджет в сомах</h1>
+      <p class="desc">
+        Записывай поступления и расходы. Сравни траты по категориям и выгрузи
+        выбранный месяц в CSV.
+      </p>
+      <div class="line">
+        <label>Месяц<input id="month" type="month" required /></label
+        ><button id="export" class="secondary">Скачать CSV</button>
+      </div>
+      <div class="grid" id="totals"></div>
+      <form>
+        <label
+          >Категория<select name="cat">
+            <option>Доход</option>
+            <option>Транспорт</option>
+            <option>Учёба</option>
+            <option>Питание</option>
+            <option>Другое</option>
+          </select></label
+        ><label
+          >Сумма<input
+            name="amount"
+            type="number"
+            min="0.01"
+            max="99999999"
+            step="0.01"
+            required /></label
+        ><label>Дата<input name="day" type="date" required /></label
+        ><button>Записать</button>
+      </form>
+      <div id="chart"></div>
+      <h2>Операции</h2>
+      <div id="rows"></div>
+    </main>
+    <footer>
+      Нуржигит Нурдинов<a href="https://github.com/tuheguhuh369-art">GitHub</a>
+    </footer>
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mosaic · Пиксельная студия</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header><b>Mosaic</b><span>Пиксельная студия</span></header>
+    <main>
+      <h1>Пиксельная студия</h1>
+      <p class="desc">
+        Рисуй мышью или пальцем. Используй палитру, ластик и отмену действий.
+        Сохрани работу в PNG.
+      </p>
+      <div class="studio">
+        <canvas width="32" height="32" aria-label="Холст"></canvas>
+        <aside>
+          <h2>Палитра</h2>
+          <div id="palette"></div>
+          <input aria-label="Цвет" type="color" value="#172644" /><button
+            id="erase"
+          >
+            Ластик</button
+          ><button class="secondary" id="undo">Отменить</button
+          ><button class="secondary" id="clear">Очистить</button
+          ><button id="png">Скачать PNG</button>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      Нуржигит Нурдинов<a href="https://github.com/tuheguhuh369-art">GitHub</a>
+    </footer>
+    <script src="./app.js"></script>
+  </body>
+</html>
