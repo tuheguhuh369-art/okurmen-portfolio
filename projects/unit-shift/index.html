@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shift · Конвертер единиц</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header><b>Shift</b><span>Конвертер единиц</span></header>
+    <main>
+      <h1>Конвертер единиц</h1>
+      <p class="desc">
+        Переводи длину, объём и массу в нужную систему. Меняй единицы местами
+        одной кнопкой.
+      </p>
+      <label>Величина<select id="type"></select></label>
+      <div class="box grid">
+        <label
+          >Значение<input
+            id="value"
+            type="number"
+            value="1"
+            step="any" /></label
+        ><label>Из<select id="from"></select></label
+        ><label>В<select id="to"></select></label>
+      </div>
+      <div class="row">
+        <output class="num"></output><button>Поменять местами</button>
+      </div>
+    </main>
+    <footer>
+      Нуржигит Нурдинов<a href="https://github.com/tuheguhuh369-art">GitHub</a>
+    </footer>
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portion · Пересчёт порций</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header><b>Portion</b><span>Пересчёт порций</span></header>
+    <main>
+      <h1>Пересчёт порций</h1>
+      <p class="desc">
+        Подбери количество ингредиентов для нужного числа гостей. Можно изменить
+        рецепт и добавить продукты.
+      </p>
+      <div class="grid">
+        <label
+          >Исходные порции<input
+            id="a"
+            type="number"
+            min="1"
+            max="100"
+            value="2" /></label
+        ><label
+          >Нужно порций<input id="b" type="number" min="1" max="100" value="4"
+        /></label>
+      </div>
+      <div id="list"></div>
+      <form>
+        <input
+          aria-label="Ингредиент"
+          name="title"
+          placeholder="Продукт"
+          maxlength="48"
+          required
+        /><input
+          aria-label="Количество"
+          name="amount"
+          type="number"
+          step="any"
+          min="0.01"
+          placeholder="Количество"
+          required
+        /><select name="unit">
+          <option>г</option>
+          <option>мл</option>
+          <option>шт.</option></select
+        ><button>Добавить</button>
+      </form>
+    </main>
+    <footer>
+      Нуржигит Нурдинов<a href="https://github.com/tuheguhuh369-art">GitHub</a>
+    </footer>
+    <script src="./app.js"></script>
+  </body>
+</html>

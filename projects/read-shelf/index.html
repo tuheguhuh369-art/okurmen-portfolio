@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shelf · Книжная полка</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header><b>Shelf</b><span>Книжная полка</span></header>
+    <main>
+      <h1>Книжная полка</h1>
+      <p class="desc">
+        Запиши объём книги, обновляй текущую страницу и отслеживай прогресс
+        чтения.
+      </p>
+      <form>
+        <input
+          aria-label="Книга"
+          name="title"
+          placeholder="Название книги"
+          required
+          maxlength="80"
+        /><input
+          aria-label="Страниц"
+          name="pages"
+          type="number"
+          min="1"
+          max="50000"
+          placeholder="Всего страниц"
+          required
+        /><button>Добавить</button>
+      </form>
+      <select aria-label="Фильтр">
+        <option>Все книги</option>
+        <option>Читаю</option>
+        <option>Завершено</option>
+      </select>
+      <section></section>
+    </main>
+    <footer>
+      Нуржигит Нурдинов<a href="https://github.com/tuheguhuh369-art">GitHub</a>
+    </footer>
+    <script src="./app.js"></script>
+  </body>
+</html>

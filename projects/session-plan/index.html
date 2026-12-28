@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Plan · План подготовки</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header><b>Plan</b><span>План подготовки</span></header>
+    <main>
+      <h1>План подготовки</h1>
+      <p class="desc">
+        Укажи дату сдачи и оставшиеся темы. Распредели их равномерно по дням,
+        включая сегодня и дату сдачи.
+      </p>
+      <form style="display: grid; grid-template-columns: 1fr">
+        <label>Дата сдачи<input type="date" name="date" required /></label
+        ><label
+          >Темы, по одной в строке<textarea
+            name="topics"
+            rows="6"
+            maxlength="3000"
+            required
+          >
+Вёрстка
+Компоненты
+Проверка API
+Репетиция</textarea></label
+        ><button>Составить план</button>
+      </form>
+      <section></section>
+    </main>
+    <footer>
+      Нуржигит Нурдинов<a href="https://github.com/tuheguhuh369-art">GitHub</a>
+    </footer>
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Keys · Тренажёр печати</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header><b>Keys</b><span>Тренажёр печати</span></header>
+    <main>
+      <h1>Тренажёр печати</h1>
+      <p class="desc">
+        Набери фразу без подсказок автозамены. Скорость измеряется в символах в
+        минуту.
+      </p>
+      <div id="phrase" class="box"></div>
+      <textarea
+        spellcheck="false"
+        rows="4"
+        placeholder="Начни печатать…"
+        aria-label="Ответ"
+      ></textarea>
+      <div class="row"><b role="status"></b><button>Другая фраза</button></div>
+      <p id="result"></p>
+    </main>
+    <footer>
+      Нуржигит Нурдинов<a href="https://github.com/tuheguhuh369-art">GitHub</a>
+    </footer>
+    <script src="./app.js"></script>
+  </body>
+</html>
